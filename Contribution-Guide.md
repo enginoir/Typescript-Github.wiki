@@ -1,0 +1,1 @@
+Guidance for contributing in the repository
