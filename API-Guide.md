@@ -1,1 +1,0 @@
-Hereby, the guide to create and use the API
