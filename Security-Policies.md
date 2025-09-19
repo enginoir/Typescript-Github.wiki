@@ -1,1 +1,0 @@
-Vault ensures data encryption at rest and in transit
